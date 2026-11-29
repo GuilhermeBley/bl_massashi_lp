@@ -1,0 +1,38 @@
+# Deploy para Azure Static Web Apps via Azure DevOps Pipelines.
+# Alternativa ao workflow do GitHub Actions: mantenha só o que for usar.
+# Pré-requisito: variable group "matamura-swa" com a variável secreta
+# AZURE_STATIC_WEB_APPS_API_TOKEN (Azure Portal > Static Web App > Manage deployment token).
+
+trigger:
+  branches:
+    include:
+      - main
+
+pr: none
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  - group: matamura-swa
+
+steps:
+  - task: UseNode@1
+    displayName: Use Node 22
+    inputs:
+      version: "22.x"
+
+  - script: |
+      corepack enable
+      yarn install --immutable
+      yarn build
+    displayName: Install & build (Yarn 4)
+
+  - task: AzureStaticWebApp@0
+    displayName: Deploy to Azure Static Web Apps
+    inputs:
+      app_location: dist
+      output_location: ""
+      skip_app_build: true
+      skip_api_build: true
+      azure_static_web_apps_api_token: $(AZURE_STATIC_WEB_APPS_API_TOKEN)
