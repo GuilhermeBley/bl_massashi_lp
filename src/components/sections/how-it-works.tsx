@@ -5,7 +5,7 @@ import { site, whatsappLink } from "@/content/site"
 
 export function HowItWorks() {
   return (
-    <section aria-labelledby="como-funciona-title" className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-24">
+    <section aria-labelledby="como-funciona-title" className="mx-auto max-w-6xl px-5 py-14 sm:px-8 lg:py-20">
       <SectionHeading id="como-funciona-title" eyebrow="Como começar" title="Três passos até a sua primeira aula" />
 
       <ol className="relative mt-14 grid gap-10 md:grid-cols-3 md:gap-8">

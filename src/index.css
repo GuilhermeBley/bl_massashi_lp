@@ -46,6 +46,12 @@
   --brand-green: oklch(0.7 0.18 132);
   --brand-green-ink: oklch(0.55 0.15 135);
   --brand-lime: oklch(0.9 0.2 120);
+
+  /* Logo (2026 artwork): light green, green and purple dots; deep purple wordmark */
+  --logo-dot-light: #8bc27e;
+  --logo-green: #4ca34b;
+  --logo-dot-purple: #4b0b68;
+  --logo-purple: #2e0b42;
 }
 
 @theme inline {
@@ -88,6 +94,10 @@
   --color-brand-green: var(--brand-green);
   --color-brand-green-ink: var(--brand-green-ink);
   --color-brand-lime: var(--brand-lime);
+  --color-logo-dot-light: var(--logo-dot-light);
+  --color-logo-green: var(--logo-green);
+  --color-logo-dot-purple: var(--logo-dot-purple);
+  --color-logo-purple: var(--logo-purple);
 }
 
 @layer base {
@@ -98,6 +108,18 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
+  }
+
+  /*
+   * Never let the page pan sideways on phones: decorative blobs, rotated cards and
+   * floating badges poke past the edges. "clip" (unlike "hidden") does not create a
+   * scroll container, so the sticky header keeps working.
+   */
+  html {
+    overflow-x: hidden;
+  }
+  body {
+    overflow-x: clip;
   }
 
   body {

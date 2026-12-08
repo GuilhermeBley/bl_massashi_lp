@@ -36,7 +36,7 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-18 max-w-6xl items-center justify-between gap-6 px-5 sm:px-8">
         <a href="#inicio" aria-label={`${site.name}: voltar ao início`} className="rounded-md">
-          <Logo className="text-[0.95rem]" />
+          <Logo withTagline compact className="text-base" />
         </a>
 
         <nav aria-label="Principal" className="hidden lg:block">
@@ -75,7 +75,7 @@ export function SiteHeader() {
               <SheetHeader className="border-b px-6 py-5">
                 <SheetTitle asChild>
                   <span>
-                    <Logo className="text-[0.95rem]" />
+                    <Logo withTagline compact className="text-base" />
                   </span>
                 </SheetTitle>
                 <SheetDescription className="sr-only">Navegação do site</SheetDescription>

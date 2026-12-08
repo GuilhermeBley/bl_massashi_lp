@@ -17,7 +17,7 @@ export function WhyUs() {
     <section
       id="diferenciais"
       aria-labelledby="diferenciais-title"
-      className="relative isolate overflow-hidden bg-brand-purple-deep py-20 text-white lg:py-28"
+      className="relative isolate overflow-hidden bg-brand-purple-deep py-14 text-white lg:py-20"
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -top-32 left-1/2 size-[40rem] -translate-x-1/2 rounded-full bg-brand-purple-bright/30 blur-3xl" />

@@ -28,6 +28,12 @@ export const site = {
   address: "Av. Coração de Jesus, 461 - Vila Olinda, Piedade - SP, 18170-000",
   mapsUrl: "https://maps.app.goo.gl/7yvGh6xPaHqWBsdeA",
 
+  /** Como as aulas acontecem: na escola, em Piedade-SP, ou online, de qualquer lugar. */
+  modalities: [
+    { id: "presencial", title: "Presencial", text: "Na nossa escola em Piedade-SP" },
+    { id: "online", title: "Online", text: "Para alunos de todo o Brasil e do mundo" },
+  ],
+
   whatsapp: {
     display: "(15) 99258-8950",
     defaultMessage: "Olá! Vim pelo site e quero saber mais sobre os cursos da Matamura Idiomas.",
@@ -47,7 +53,7 @@ export const site = {
   ],
 
   hero: {
-    eyebrow: "Escola de idiomas em Piedade-SP",
+    eyebrow: "Em Piedade-SP e online para todo o Brasil",
     titleStart: "Inglês e japonês num lugar onde você é",
     titleHighlight: "VIP",
     // O parágrafo de apoio fica em components/sections/hero.tsx (tem trechos marcados com lang="en"/"ja").
@@ -68,6 +74,7 @@ export const site = {
         "Para conversar com confiança na escola, no trabalho e em viagens. Fala, escuta, leitura e escrita caminhando juntas, no seu ritmo.",
       highlights: [
         "Turmas para crianças, adolescentes e adultos",
+        "Aulas presenciais ou online, de onde você estiver",
         "Conversação presente desde o começo",
         "Cultura de verdade: Halloween, Easter e St. Patrick's Day",
       ],
@@ -85,6 +92,7 @@ export const site = {
         "Para quem tem raízes nikkei, sonha em viajar, estudar ou trabalhar no Japão, ou é apaixonado por anime, mangá e cultura japonesa.",
       highlights: [
         "Hiragana, katakana e kanji passo a passo",
+        "Aulas presenciais ou online, de onde você estiver",
         "Expressões do dia a dia e conversação",
         "Língua e cultura japonesa lado a lado",
       ],
@@ -135,8 +143,8 @@ export const site = {
       text: "Conte qual idioma você quer aprender e qual é o seu objetivo.",
     },
     {
-      title: "Conheça a escola",
-      text: "A gente conversa sobre o seu nível e indica a turma ideal para você.",
+      title: "Encontre sua turma",
+      text: "A gente conversa sobre o seu nível e indica a turma ideal para você, presencial ou online.",
     },
     {
       title: "Comece a aprender",
@@ -192,19 +200,23 @@ export const site = {
       a: "Sim. Hiragana, katakana e kanji são apresentados passo a passo, junto com vocabulário, conversação e cultura japonesa.",
     },
     {
+      q: "Vocês têm aulas online?",
+      a: "Sim! Além das aulas presenciais em Piedade-SP, temos aulas online para alunos de qualquer lugar do Brasil e do mundo. Você só precisa de internet e de um computador, tablet ou celular.",
+    },
+    {
       q: "Quanto custa o curso?",
       a: "Os valores dependem do idioma e da turma. Chame a gente no WhatsApp para receber as condições atuais.",
     },
     {
       q: "Onde fica a escola?",
-      a: "Estamos em Piedade-SP. Fale com a gente no WhatsApp para receber a localização e agendar uma visita.",
+      a: "Estamos em Piedade-SP. Fale com a gente no WhatsApp para receber a localização e agendar uma visita. Mora longe? Você pode estudar com a gente online.",
     },
   ],
 
   contact: {
     title: "Vem ser VIP na Matamura",
     description:
-      "Tire suas dúvidas, conheça as turmas e venha visitar a escola. É só mandar uma mensagem.",
+      "Tire suas dúvidas e conheça as turmas: venha visitar a escola em Piedade-SP ou estude online de onde estiver. É só mandar uma mensagem.",
     photo: fachada,
     photoAlt: "Entrada da escola com a placa “Matamura Ensino de Idiomas”",
   },

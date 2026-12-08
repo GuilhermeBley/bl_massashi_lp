@@ -1,4 +1,4 @@
-import { MapPinIcon } from "lucide-react"
+import { GlobeIcon, MapPinIcon } from "lucide-react"
 import { BrandDots } from "@/components/brand/logo"
 import { FacebookIcon, InstagramIcon, WhatsAppIcon } from "@/components/icons/social"
 import { Button } from "@/components/ui/button"
@@ -8,7 +8,7 @@ export function Contact() {
   const { contact, social, whatsapp } = site
 
   return (
-    <section id="contato" aria-labelledby="contato-title" className="px-5 pb-20 sm:px-8 lg:pb-28">
+    <section id="contato" aria-labelledby="contato-title" className="px-5 pb-14 sm:px-8 lg:pb-20">
       <div className="relative isolate mx-auto grid max-w-6xl items-center gap-10 overflow-hidden rounded-[2.5rem] bg-brand-purple px-6 py-12 text-white sm:px-12 sm:py-16 lg:grid-cols-[1.25fr_0.75fr] lg:gap-14">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
           <div className="absolute -right-24 -bottom-40 size-[28rem] rounded-full bg-brand-lime/20 blur-3xl" />
@@ -66,6 +66,10 @@ export function Contact() {
                 <MapPinIcon className="mt-0.5 size-5 shrink-0" aria-hidden="true" />
                 {site.address}
               </a>
+            </li>
+            <li className="inline-flex items-start gap-2">
+              <GlobeIcon className="mt-0.5 size-5 shrink-0" aria-hidden="true" />
+              Aulas online para todo o Brasil e o mundo
             </li>
           </ul>
         </div>

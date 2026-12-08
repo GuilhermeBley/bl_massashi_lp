@@ -1,5 +1,5 @@
 import type { ReactNode } from "react"
-import { ArrowDownIcon, CrownIcon, MapPinIcon } from "lucide-react"
+import { ArrowDownIcon, CrownIcon, GlobeIcon, MapPinIcon } from "lucide-react"
 import { BrandDots } from "@/components/brand/logo"
 import { Flag, type FlagCode } from "@/components/icons/flags"
 import { WhatsAppIcon } from "@/components/icons/social"
@@ -11,7 +11,7 @@ export function Hero() {
   const { hero } = site
 
   return (
-    <section id="inicio" aria-labelledby="hero-title" className="relative isolate overflow-hidden">
+    <section id="inicio" aria-labelledby="hero-title" className="relative isolate overflow-x-clip">
       {/* Background decoration */}
       <div
         aria-hidden="true"
@@ -22,13 +22,13 @@ export function Hero() {
         <div className="dot-grid absolute top-24 right-[8%] h-40 w-56 text-brand-purple/15" />
       </div>
 
-      <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pt-10 pb-20 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:pt-16 lg:pb-28">
+      <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pt-10 pb-12 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:pt-16 lg:pb-14">
         <div className="flex flex-col items-start gap-7">
           <Badge
             variant="secondary"
-            className="gap-1.5 rounded-full border-brand-purple/10 px-3.5 py-1.5 text-xs font-semibold text-brand-purple"
+            className="gap-1.5 rounded-full border-brand-purple/10 px-3.5 py-1.5 text-xs font-semibold whitespace-normal text-brand-purple"
           >
-            <MapPinIcon className="size-3.5" />
+            <GlobeIcon className="size-3.5 shrink-0" />
             {hero.eyebrow}
           </Badge>
 
@@ -44,6 +44,34 @@ export function Hero() {
             <span lang="en">“hello”</span> ao primeiro <span lang="ja">“こんにちは”</span>, você aprende
             com um time próximo, animado e cheio de cultura.
           </p>
+
+          <ul aria-label="Como são as aulas" className="grid w-full gap-3 sm:max-w-xl sm:grid-cols-2">
+            {site.modalities.map((modality) => {
+              const isOnline = modality.id === "online"
+              const Icon = isOnline ? GlobeIcon : MapPinIcon
+              return (
+                <li
+                  key={modality.id}
+                  className="flex items-center gap-3 rounded-2xl border border-brand-purple/10 bg-white/80 px-4 py-3 shadow-xs"
+                >
+                  <span
+                    aria-hidden="true"
+                    className={
+                      isOnline
+                        ? "inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-lime text-brand-purple-deep"
+                        : "inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-purple text-white"
+                    }
+                  >
+                    <Icon className="size-5" />
+                  </span>
+                  <span className="flex flex-col leading-tight">
+                    <span className="font-extrabold text-brand-purple-deep">{modality.title}</span>
+                    <span className="text-sm text-muted-foreground">{modality.text}</span>
+                  </span>
+                </li>
+              )
+            })}
+          </ul>
 
           <ul aria-label="Para quem são as turmas" className="flex flex-wrap gap-2">
             {hero.audiences.map((audience) => (
@@ -105,8 +133,8 @@ function ChatPreview() {
       >
         <figcaption className="mb-6 flex items-center justify-between">
           <span className="inline-flex items-center gap-3">
-            <span className="inline-flex size-10 items-center justify-center rounded-full bg-white/10">
-              <BrandDots inverted className="text-[0.8rem]" />
+            <span className="inline-flex size-10 items-center justify-center rounded-full bg-white">
+              <BrandDots className="text-[0.8rem]" />
             </span>
             <span className="flex flex-col leading-tight">
               <span className="text-sm font-bold">Aula de hoje</span>
@@ -136,9 +164,9 @@ function ChatPreview() {
             aria-hidden="true"
             className="mt-1 inline-flex w-fit items-center gap-1.5 rounded-2xl rounded-bl-md bg-white/10 px-4 py-3"
           >
-            <span className="size-2 animate-bounce rounded-full bg-brand-green [animation-delay:-0.3s]" />
-            <span className="size-2 animate-bounce rounded-full bg-brand-green [animation-delay:-0.15s]" />
-            <span className="size-2 animate-bounce rounded-full bg-brand-lime" />
+            <span className="size-2 animate-bounce rounded-full bg-logo-dot-light [animation-delay:-0.3s]" />
+            <span className="size-2 animate-bounce rounded-full bg-logo-green [animation-delay:-0.15s]" />
+            <span className="size-2 animate-bounce rounded-full bg-logo-dot-purple" />
           </div>
         </div>
       </figure>

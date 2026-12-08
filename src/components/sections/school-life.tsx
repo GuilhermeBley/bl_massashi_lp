@@ -8,7 +8,7 @@ export function SchoolLife() {
   const { schoolLife, social } = site
 
   return (
-    <section id="vida-na-escola" aria-labelledby="vida-title" className="bg-secondary/60 py-20 lg:py-28">
+    <section id="vida-na-escola" aria-labelledby="vida-title" className="bg-secondary/60 py-14 lg:py-20">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <SectionHeading

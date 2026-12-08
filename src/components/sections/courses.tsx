@@ -8,12 +8,12 @@ import { type Course, site, whatsappLink } from "@/content/site"
 
 export function Courses() {
   return (
-    <section id="cursos" aria-labelledby="cursos-title" className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+    <section id="cursos" aria-labelledby="cursos-title" className="mx-auto max-w-6xl px-5 pt-8 pb-14 sm:px-8 lg:pt-10 lg:pb-20">
       <SectionHeading
         id="cursos-title"
         eyebrow="Cursos"
         title="Escolha seu próximo idioma"
-        description="Dois idiomas, o mesmo cuidado: turmas pensadas para cada idade e para cada objetivo."
+        description="Dois idiomas, o mesmo cuidado: turmas presenciais e online, pensadas para cada idade e para cada objetivo."
       />
 
       <div className="mt-14 grid gap-6 md:grid-cols-2 lg:gap-8">

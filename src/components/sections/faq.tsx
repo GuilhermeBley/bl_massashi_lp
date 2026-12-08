@@ -7,7 +7,7 @@ import { site, whatsappLink } from "@/content/site"
 
 export function Faq() {
   return (
-    <section id="duvidas" aria-labelledby="duvidas-title" className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+    <section id="duvidas" aria-labelledby="duvidas-title" className="mx-auto max-w-6xl px-5 py-14 sm:px-8 lg:py-20">
       <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div className="flex flex-col items-start gap-8">
           <SectionHeading

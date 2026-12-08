@@ -10,9 +10,10 @@ export function SiteFooter() {
     <footer className="bg-brand-purple-deep text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="flex flex-col gap-4">
-          <Logo inverted className="text-lg" />
+          <Logo inverted withTagline className="self-start text-2xl" />
           <p className="max-w-xs text-sm text-white/70">
-            Inglês e japonês em {site.city}-{site.state}. {site.tagline}
+            Inglês e japonês para todas as idades: presencial em {site.city}-{site.state} e online para todo o
+            Brasil e o mundo.
           </p>
         </div>
 
